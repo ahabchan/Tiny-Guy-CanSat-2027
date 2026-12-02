@@ -11,4 +11,6 @@
 
    **Mafoya KOKODE**
 
+   **Raphaël BARRA**
+
 </div>
